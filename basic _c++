@@ -1,0 +1,20 @@
+#include<iostream>
+using namespace std;
+int main(){
+    cout<< "hellow world \n";
+    int a = 10;
+    int b = 20;
+    cout << "LEARNING C++ LANGUAGE \n";
+    cout<< "this is case sensitive language\n";
+    cout<< "LEARNING C++ IS FUN\n";
+    cout<< "using this in operating system \n";
+    cout<< "the addition is \n";
+    cout<<  a+b;
+    cout << "Hello" << "\n\n" << "\"";
+   
+    cout<< "\nMultiplication of two numbers "  << a << " and " << b <<" is " << a*b;
+    cout<< "\nmodule of " << a <<" and " << b << " is " << a%b;
+    cout<< "\ndivision of " << a <<" and " << b << " is " << a%b;
+    cout<< "\nsubtraction of " << a <<" and " << b << " is " << a-b;
+    return 0;
+}
